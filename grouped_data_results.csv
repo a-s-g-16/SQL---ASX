@@ -1,0 +1,61 @@
+"ticker","company_name","sector","year","revenue","net_income","total_assets","equity","dividends"
+"ALL","Aristocrat Leisure Limited","consumer discretionary",2022,5573.7,948.5,10120.4,6022.7,345.2
+"ALL","Aristocrat Leisure Limited","consumer discretionary",2023,6295.7,1454.1,10922.3,6726.1,416.6
+"ALL","Aristocrat Leisure Limited","consumer discretionary",2024,5673.4,1303.4,10303.4,6279.9,491.5
+"ALL","Aristocrat Leisure Limited","consumer discretionary",2025,6297,1640.3,10392.5,6557.2,576.9
+"ALL","Aristocrat Leisure Limited","consumer discretionary",2026,6092.4,1371.4,9235.5,5689.9,603.3
+"BHP","BHP Group Limited","materials",2022,89779.93,42615.75,137902.2,70665.35,22698.06
+"BHP","BHP Group Limited","materials",2023,80017.16,19211.43,151959.19,72802.28,12807.62
+"BHP","BHP Group Limited","materials",2024,84927.17,12049.84,153535.83,73676.56,11285.37
+"BHP","BHP Group Limited","materials",2025,79237.49,13940.99,165334.69,79358.83,8632.93
+"BHP","BHP Group Limited","materials",2026,86742.04,14515.56,175440.63,81400.74,12905.02
+"CBA","Commonwealth Bank of Australia","financials",2022,23110,10690,1215260,72838,6559
+"CBA","Commonwealth Bank of Australia","financials",2023,26795,9998,1252423,71633,7569
+"CBA","Commonwealth Bank of Australia","financials",2024,26399,9394,1254076,73088,7784
+"CBA","Commonwealth Bank of Australia","financials",2025,27898,10116,1353799,78776,8116
+"CBA","Commonwealth Bank of Australia","financials",2026,29457,10866,1452456,78704,8451
+"CSL","CSL Limited","health care",2022,14566.45,3109.57,41075.34,21123.82,1474.86
+"CSL","CSL Limited","health care",2023,19789.81,3262.12,54356.44,26741.67,1693.51
+"CSL","CSL Limited","health care",2024,22582.96,4031.36,57030.34,29100.14,1950.07
+"CSL","CSL Limited","health care",2025,24048.55,4640.3,59884.62,32533.5,2190.31
+"CSL","CSL Limited","health care",2026,23319.67,-3807.14,48628.56,23568.51,2072.6
+"FMG","Fortescue Ltd","materials",2022,23983.42,8546.59,41117.36,25134.12,6175.84
+"FMG","Fortescue Ltd","materials",2023,25084.44,7133.85,42331.23,26999.7,5327.34
+"FMG","Fortescue Ltd","materials",2024,27801.45,8671.55,45087.9,29295.13,6198.11
+"FMG","Fortescue Ltd","materials",2025,24022.28,5213.77,46375.48,30328.33,3386.71
+"FMG","Fortescue Ltd","materials",2026,25045.36,4236.72,45641.13,29260.1,3415.95
+"GMG","Goodman Group","real estate",2022,2091.8,3414,21432.4,16424.8,560.5
+"GMG","Goodman Group","real estate",2023,1968.9,1559.9,24027.2,18024.8,564.6
+"GMG","Goodman Group","real estate",2024,1983.4,-98.9,23828.1,17537.9,569.8
+"GMG","Goodman Group","real estate",2025,2311,1666.4,31565.3,23310.1,591.4
+"GMG","Goodman Group","real estate",2026,2562.7,2778.7,33432.5,24948.2,613.4
+"MQG","Macquarie Group Limited","financials",2022,13803,4559,399176,28806,2360
+"MQG","Macquarie Group Limited","financials",2023,16670,5015,387872,34106,2315
+"MQG","Macquarie Group Limited","financials",2024,15274,3385,403404,33996,2456
+"MQG","Macquarie Group Limited","financials",2025,15272,3583,445221,35789,2473
+"MQG","Macquarie Group Limited","financials",2026,17101,4692,540101,36856,2654
+"RIO","Rio Tinto Group","materials",2021,84610.81,28136.97,141729.98,77947.63,22386.98
+"RIO","Rio Tinto Group","materials",2022,80136.47,17875.42,142042.94,77412.18,11539.98
+"RIO","Rio Tinto Group","materials",2023,81422.06,15154.11,152054.46,82732.81,10697.37
+"RIO","Rio Tinto Group","materials",2024,81384.86,17521.3,166131.98,93688.25,9858.76
+"RIO","Rio Tinto Group","materials",2025,89446.66,15465.93,191999.28,100455.57,10087.15
+"TLS","Telstra Group Limited","communication services",2022,21277,1688,41628,16976,1919
+"TLS","Telstra Group Limited","communication services",2023,22702,1928,45029,17816,1964
+"TLS","Telstra Group Limited","communication services",2024,22928,1622,45550,17352,2080
+"TLS","Telstra Group Limited","communication services",2025,23125,2172,44968,16316,2178
+"TLS","Telstra Group Limited","communication services",2026,22937,2241,44119,14986,2350
+"WDS","Woodside Energy Group Ltd","energy",2021,9277.27,2642.46,36465.55,19599.17,1741.65
+"WDS","Woodside Energy Group Ltd","energy",2022,24258.47,9373.34,87070.18,54494.27,6929.76
+"WDS","Woodside Energy Group Ltd","energy",2023,21084.37,2501.08,81293.75,51644.68,4004.73
+"WDS","Woodside Energy Group Ltd","energy",2024,19989.02,5419.29,99020.39,58433.73,3512.75
+"WDS","Woodside Energy Group Ltd","energy",2025,20149.47,4217.98,99671.7,59716.69,3302.38
+"WES","Wesfarmers Limited","consumer discretionary",2022,36838,2352,27286,7981,2041
+"WES","Wesfarmers Limited","consumer discretionary",2023,43550,2465,26546,8281,2167
+"WES","Wesfarmers Limited","consumer discretionary",2024,44189,2557,27309,8585,2247
+"WES","Wesfarmers Limited","consumer discretionary",2025,45700,2926,27981,9189,2792
+"WES","Wesfarmers Limited","consumer discretionary",2026,47274,2874,28884,7977,2974
+"WOW","Woolworths Group Limited","consumer staples",2022,60849,7934,33273,6104,1116
+"WOW","Woolworths Group Limited","consumer staples",2023,64294,1618,33648,6565,1267
+"WOW","Woolworths Group Limited","consumer staples",2024,67922,108,33936,5570,1759
+"WOW","Woolworths Group Limited","consumer staples",2025,69077,963,33829,4962,1026
+"WOW","Woolworths Group Limited","consumer staples",2026,71539,1138,34065,4910,1185
